@@ -15,6 +15,18 @@ Stacks split into two families:
 - **Cyclic / rule-based** (Si Stebbins, Eight Kings, "Eyes" stacks) — built from a simple repeating rule. Trivial to learn, but a careful spectator who sees a few cards in a row can reconstruct the principle.
 - **Memorised** (Aronson, Mnemonica, Nikola, Redford) — looks random because it essentially is: the order is engineered for a catalogue of tricks, at the up-front cost of memorising 52 arbitrary positions.
 
+```mermaid
+flowchart TD
+    A[Memorised deck] --> B[Cyclic / rule-based]
+    A --> C[Memorised / arbitrary order]
+    B --> B1[Si Stebbins]
+    B --> B2[Eight Kings]
+    C --> C1[Aronson]
+    C --> C2[Mnemonica]
+    C --> C3[Nikola]
+    C --> C4[Redford]
+```
+
 ## Famous stacks
 
 - **Si Stebbins** (cyclic) — each card +3 in value mod 13, suits rotate C→H→S→D. Know two adjacent cards, know all 52.
@@ -38,6 +50,14 @@ The cost is real: a weekend to several weeks to memorise 52 positions, and a sep
 ## Learning it
 
 The classical approach pairs a **peg system** with a **method of loci**: assign each card a fixed mnemonic image (often via a phonetic system like the Major System), assign each position 1–52 a location in a memory palace, then walk the palace once to place all 52 images. Most workers also drill raw flashcards — position→card and card→position — until both directions are reflexive; the mnemonics get you to fluency, the flashcards get you to performance speed.
+
+```mermaid
+flowchart LR
+    S1["Peg system<br/>card → image"] --> S2["Memory palace<br/>position → location"]
+    S2 --> S3["Walk the palace once<br/>place all 52 images"]
+    S3 --> S4["Drill flashcards<br/>position ↔ card"]
+    S4 --> S5["Performance speed<br/>&lt; 2s either direction"]
+```
 
 ## Reading
 

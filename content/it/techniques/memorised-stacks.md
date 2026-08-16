@@ -15,6 +15,18 @@ Gli stack si dividono in due famiglie:
 - **Ciclici / basati su regola** (Si Stebbins, Eight Kings, gli stack "Eyes") — costruiti da una regola semplice e ripetitiva. Facili da imparare, ma uno spettatore attento che vede poche carte in fila può ricostruire il principio.
 - **Memorizzati** (Aronson, Mnemonica, Nikola, Redford) — sembrano casuali perché essenzialmente lo sono: l'ordine è progettato per un catalogo di giochi, al costo iniziale di memorizzare 52 posizioni arbitrarie.
 
+```mermaid
+flowchart TD
+    A[Mazzo memorizzato] --> B[Ciclico / basato su regola]
+    A --> C[Memorizzato / ordine arbitrario]
+    B --> B1[Si Stebbins]
+    B --> B2[Eight Kings]
+    C --> C1[Aronson]
+    C --> C2[Mnemonica]
+    C --> C3[Nikola]
+    C --> C4[Redford]
+```
+
 ## Stack famosi
 
 - **Si Stebbins** (ciclico) — ogni carta +3 in valore mod 13, i semi ruotano F→C→P→Q. Conosci due carte adiacenti, conosci tutte e 52.
@@ -38,6 +50,14 @@ Il costo è reale: da un weekend a diverse settimane per memorizzare 52 posizion
 ## Come impararlo
 
 L'approccio classico combina un **sistema a pioli** (peg system) con un **metodo dei loci**: si assegna a ogni carta un'immagine mnemonica fissa (spesso tramite un sistema fonetico come il Major System), si assegna a ogni posizione da 1 a 52 un luogo in un palazzo della memoria, poi si percorre il palazzo una volta per collocare tutte e 52 le immagini. Molti lavorano anche con flashcard grezze — posizione→carta e carta→posizione — finché entrambe le direzioni non diventano riflesse; la mnemotecnica porta alla padronanza, le flashcard alla velocità da esibizione.
+
+```mermaid
+flowchart LR
+    S1["Sistema a pioli<br/>carta → immagine"] --> S2["Palazzo della memoria<br/>posizione → luogo"]
+    S2 --> S3["Percorri il palazzo una volta<br/>colloca tutte e 52 le immagini"]
+    S3 --> S4["Flashcard<br/>posizione ↔ carta"]
+    S4 --> S5["Velocità da esibizione<br/>&lt; 2s in entrambe le direzioni"]
+```
 
 ## Letture
 
