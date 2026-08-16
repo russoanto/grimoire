@@ -1,0 +1,133 @@
+baseURL = "https://russoanto.github.io/grimoire/"
+theme = "hugo-blog-awesome"
+
+title = "Grimoire"
+defaultContentLanguage = "en"
+
+pygmentsCodefences = true
+pygmentsUseClasses = true
+
+rssLimit = 10
+copyright = "Antonio Russo"
+enableEmoji = true
+
+[frontmatter]
+date = ["date", "publishDate", "lastmod"]
+lastmod = ["lastmod", ":git", "date", "publishDate"]
+publishDate = ["publishDate", "date"]
+expiryDate = ["expiryDate"]
+
+[taxonomies]
+tag = "tags"
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = false
+
+############################## English ##############################
+[Languages.en]
+  label = "English"
+  locale = "en-us"
+  contentDir = "content/en"
+  weight = 1
+
+  [[Languages.en.menu.main]]
+    pageRef = "/"
+    name = "Home"
+    url = "/"
+    weight = 10
+  [[Languages.en.menu.main]]
+    pageRef = "authors"
+    name = "Authors"
+    url = "/authors/"
+    weight = 20
+  [[Languages.en.menu.main]]
+    pageRef = "techniques"
+    name = "Techniques"
+    url = "/techniques/"
+    weight = 30
+  [[Languages.en.menu.main]]
+    pageRef = "effects"
+    name = "Effects"
+    url = "/effects/"
+    weight = 40
+
+  [Languages.en.params]
+    description = "An open encyclopedia of card and coin magic: authors, techniques, and effects."
+    mainSections = ["authors", "techniques", "effects"]
+    defaultColor = "dark"
+    justifyContent = false
+    relatedPosts = true
+    code_copy_button = true
+    homeSubtitlePrinter = true
+    scrollToTop = true
+    readTime = false
+    shareSocial = true
+    homeSubtitle = "An encyclopedia of card and coin magic"
+
+    [Languages.en.params.author]
+      avatar = "avatar.jpg"
+      intro = "Grimoire"
+      name = "Grimoire"
+      description = "Authors, techniques, and effects in card and coin magic — in English and Italian."
+
+  [[Languages.en.params.socialIcons]]
+    name = "github"
+    url = "https://github.com/russoanto"
+
+############################## Italian ##############################
+[Languages.it]
+  label = "Italiano"
+  locale = "it-it"
+  contentDir = "content/it"
+  weight = 2
+
+  [[Languages.it.menu.main]]
+    pageRef = "/"
+    name = "Home"
+    url = "/"
+    weight = 10
+  [[Languages.it.menu.main]]
+    pageRef = "authors"
+    name = "Autori"
+    url = "/authors/"
+    weight = 20
+  [[Languages.it.menu.main]]
+    pageRef = "techniques"
+    name = "Tecniche"
+    url = "/techniques/"
+    weight = 30
+  [[Languages.it.menu.main]]
+    pageRef = "effects"
+    name = "Effetti"
+    url = "/effects/"
+    weight = 40
+
+  [Languages.it.params]
+    description = "Un'enciclopedia aperta di magia con carte e monete: autori, tecniche ed effetti."
+    mainSections = ["authors", "techniques", "effects"]
+    defaultColor = "dark"
+    justifyContent = false
+    relatedPosts = true
+    code_copy_button = true
+    homeSubtitlePrinter = true
+    scrollToTop = true
+    readTime = false
+    shareSocial = true
+    homeSubtitle = "Un'enciclopedia di magia con carte e monete"
+
+    [Languages.it.params.author]
+      avatar = "avatar.jpg"
+      intro = "Grimoire"
+      name = "Grimoire"
+      description = "Autori, tecniche ed effetti di magia con carte e monete — in italiano e in inglese."
+
+  [[Languages.it.params.socialIcons]]
+    name = "github"
+    url = "https://github.com/russoanto"
