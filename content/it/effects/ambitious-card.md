@@ -28,7 +28,7 @@ La forza del plot sta nella ripetizione con condizioni crescenti. Ogni fase aume
 
 ## Famiglia di metodi
 
-Non esiste un metodo unico — Ambitious Card è un *plot* che assorbe quasi qualsiasi tecnica per controllare una carta in una posizione nota e riprodurla in seguito: double lift, varie forme del pass classico, palm dall'alto e dal basso, carte truccate (doppio dorso, ecc.) sono tutti elementi costruttivi comuni. La maggior parte delle routine professionali è una sequenza di metodi diversi per lo stesso momento visivo, così nessuna singola mossa si ripete abbastanza da permettere al pubblico di decifrarla.
+Non esiste un metodo unico — Ambitious Card è un *plot* che assorbe quasi qualsiasi tecnica per controllare una carta in una posizione nota e riprodurla in seguito: [double lift]({{< ref "techniques/double-lift.md" >}}), varie forme del pass classico, palm dall'alto e dal basso, carte truccate (doppio dorso, ecc.) sono tutti elementi costruttivi comuni. La maggior parte delle routine professionali è una sequenza di metodi diversi per lo stesso momento visivo, così nessuna singola mossa si ripete abbastanza da permettere al pubblico di decifrarla.
 
 ```mermaid
 flowchart LR

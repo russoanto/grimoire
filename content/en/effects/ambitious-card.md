@@ -28,7 +28,7 @@ The plot's power is repetition with escalating conditions. Each phase raises the
 
 ## Method family
 
-There is no single method — Ambitious Card is a *plot* that absorbs almost any technique for controlling a card to a known position and later producing it: double lifts, various forms of the classic pass, top/bottom palms, and gimmicked cards (double-backers, etc.) are all common building blocks. Most professional routines are a sequence of different methods for the same visual beat, so no single move is repeated often enough for the audience to reverse-engineer it.
+There is no single method — Ambitious Card is a *plot* that absorbs almost any technique for controlling a card to a known position and later producing it: [double lifts]({{< ref "techniques/double-lift.md" >}}), various forms of the classic pass, top/bottom palms, and gimmicked cards (double-backers, etc.) are all common building blocks. Most professional routines are a sequence of different methods for the same visual beat, so no single move is repeated often enough for the audience to reverse-engineer it.
 
 ```mermaid
 flowchart LR
