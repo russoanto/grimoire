@@ -1,0 +1,11 @@
+:root {
+  --primary-hue: 45deg;
+  --primary-saturation: 90%;
+  --primary-lightness: 48%;
+}
+
+.dark {
+  --primary-hue: 45deg;
+  --primary-saturation: 85%;
+  --primary-lightness: 55%;
+}
