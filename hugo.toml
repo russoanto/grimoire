@@ -92,7 +92,7 @@ tag = "tags"
     displayLogo = false
 
   [params.theme]
-    default = "system"
+    default = "light"
     displayToggle = true
 
   [params.footer]
