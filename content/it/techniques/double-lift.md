@@ -18,8 +18,11 @@ Esistono molte varianti pubblicate — dove si prende la rottura (break), quale 
   <style>
     .dl-card { fill: currentColor; fill-opacity: 0.06; stroke: currentColor; stroke-width: 1.5; }
     .dl-card2 { fill: currentColor; fill-opacity: 0.12; stroke: currentColor; stroke-width: 1.5; }
+    .dl-hand-l { fill: currentColor; fill-opacity: 0.12; stroke: currentColor; stroke-width: 1.3; }
+    .dl-hand-r { fill: currentColor; fill-opacity: 0.2; stroke: currentColor; stroke-width: 1.3; stroke-dasharray: 3 2; }
     .dl-label { fill: currentColor; font-size: 12px; }
     .dl-caption { fill: currentColor; font-size: 13px; font-weight: 600; }
+    .dl-legend { fill: currentColor; font-size: 9px; opacity: 0.65; }
     .dl-leader { stroke: currentColor; stroke-width: 1; stroke-dasharray: 2 2; fill: none; opacity: 0.7; }
     .dl-arrow { stroke: currentColor; stroke-width: 2; fill: none; }
     .dl-dot { fill: currentColor; }
@@ -27,33 +30,38 @@ Esistono molte varianti pubblicate — dove si prende la rottura (break), quale 
   <!-- divider -->
   <line x1="260" y1="10" x2="260" y2="250" stroke="currentColor" stroke-opacity="0.2" />
   <!-- ===== Panel A: grip + break (top-down view) ===== -->
-  <text x="130" y="24" text-anchor="middle" class="dl-caption">1. Presa e break</text>
+  <text x="130" y="10" text-anchor="middle" class="dl-legend">— mano che tiene (sx)    ┄ mano che solleva (dx)</text>
+  <text x="130" y="26" text-anchor="middle" class="dl-caption">1. Presa e break</text>
   <text x="130" y="245" text-anchor="middle" class="dl-label" opacity="0.7">vista dall'alto</text>
   <!-- deck -->
-  <rect x="75" y="40" width="110" height="160" rx="8" class="dl-card" />
-  <text x="130" y="52" text-anchor="middle" class="dl-label" opacity="0.7">lato esterno (spettatore)</text>
-  <text x="130" y="196" text-anchor="middle" class="dl-label" opacity="0.7">lato interno (mago)</text>
-  <!-- left little-finger break, inner-right corner -->
-  <path d="M 178 176 L 192 172" class="dl-arrow" />
-  <circle cx="178" cy="176" r="3" class="dl-dot" />
-  <path d="M 192 172 L 210 172" class="dl-leader" />
-  <text x="214" y="176" class="dl-label">break al mignolo</text>
-  <text x="214" y="190" class="dl-label" opacity="0.7">(sotto le prime 2 carte)</text>
-  <!-- left thumb, left edge -->
-  <circle cx="75" cy="150" r="3" class="dl-dot" />
-  <path d="M 75 150 L 40 150" class="dl-leader" />
-  <text x="6" y="145" class="dl-label">pollice</text>
-  <text x="6" y="158" class="dl-label">sinistro</text>
-  <!-- right thumb, inner-left corner -->
-  <circle cx="80" cy="185" r="3" class="dl-dot" />
-  <path d="M 80 185 L 40 205" class="dl-leader" />
+  <rect x="75" y="42" width="110" height="158" rx="8" class="dl-card" />
+  <text x="130" y="90" text-anchor="middle" class="dl-label" opacity="0.55">lato esterno (spettatore) ↑</text>
+  <text x="130" y="182" text-anchor="middle" class="dl-label" opacity="0.55">↓ lato interno (mago)</text>
+  <!-- left hand: thumb along the left edge, resting on the card -->
+  <ellipse cx="83" cy="150" rx="10" ry="60" transform="rotate(-3 83 150)" class="dl-hand-l" />
+  <path d="M 74 150 L 40 150" class="dl-leader" />
+  <text x="4" y="145" class="dl-label">pollice</text>
+  <text x="4" y="158" class="dl-label">sinistro</text>
+  <!-- left hand: index/middle/ring fingertips curling over the right edge, resting on the card -->
+  <ellipse cx="181" cy="75" rx="12" ry="15" transform="rotate(10 181 75)" class="dl-hand-l" />
+  <ellipse cx="181" cy="105" rx="12" ry="15" transform="rotate(10 181 105)" class="dl-hand-l" />
+  <ellipse cx="181" cy="135" rx="12" ry="15" transform="rotate(10 181 135)" class="dl-hand-l" />
+  <path d="M 193 103 L 222 98" class="dl-leader" />
+  <text x="226" y="96" class="dl-label">dita</text>
+  <text x="226" y="109" class="dl-label">sinistre</text>
+  <!-- left hand: little finger, holding the break -->
+  <ellipse cx="181" cy="165" rx="12" ry="15" transform="rotate(10 181 165)" class="dl-hand-l" />
+  <path d="M 193 165 L 222 165" class="dl-leader" />
+  <text x="226" y="162" class="dl-label">break al</text>
+  <text x="226" y="175" class="dl-label">mignolo</text>
+  <!-- right hand: thumb at the inner-left corner, resting on the card -->
+  <ellipse cx="88" cy="178" rx="14" ry="10" transform="rotate(-30 88 178)" class="dl-hand-r" />
+  <path d="M 78 186 L 40 205" class="dl-leader" />
   <text x="0" y="220" class="dl-label">pollice</text>
   <text x="0" y="233" class="dl-label">destro</text>
-  <!-- right fingers, outer end -->
-  <circle cx="115" cy="42" r="3" class="dl-dot" />
-  <circle cx="145" cy="42" r="3" class="dl-dot" />
-  <path d="M 130 42 L 130 16" class="dl-leader" />
-  <text x="130" y="12" text-anchor="middle" class="dl-label">indice/medio destri</text>
+  <!-- right hand: first/second fingers at the outer end, resting on the card -->
+  <ellipse cx="117" cy="55" rx="11" ry="16" transform="rotate(8 117 55)" class="dl-hand-r" />
+  <ellipse cx="147" cy="55" rx="11" ry="16" transform="rotate(-8 147 55)" class="dl-hand-r" />
   <!-- ===== Panel B: the lift (side/perspective schematic) ===== -->
   <text x="390" y="24" text-anchor="middle" class="dl-caption">2. Sollevare come una</text>
   <!-- rest of deck -->
