@@ -70,6 +70,10 @@ tag = "tags"
     name = "Effetti"
     weight = 3
   [[languages.it.menu.main]]
+    pageRef = "/articles"
+    name = "Articoli"
+    weight = 4
+  [[languages.it.menu.main]]
     name = "Cerca"
     weight = 4
     [languages.it.menu.main.params]
